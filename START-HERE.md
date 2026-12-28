@@ -4,22 +4,37 @@
 
 This is the central, reusable engineering reference for all Microsoft Dynamics 365 / Dataverse CRM projects.
 
-It is not a project data repository and it is not itself a plugin. It contains written standards, routing guidance, and templates.
+It is not a project data repository and it is not itself a plugin. It contains the shared instruction baseline, written standards, routing guidance, evidence rules, and templates.
+
+## Setup for an existing Global ITS CRM ChatGPT Project
+
+Each project repository contains a complete `PROJECT_INSTRUCTIONS.md` made from two parts:
+1. The identical **Universal CRM Project Instructions** section.
+2. The project's own repository configuration, source-of-truth paths, isolation rules, and constraints.
+
+For an existing project:
+1. Open that project's GitHub repository and read its complete `PROJECT_INSTRUCTIONS.md` from the configured branch.
+2. Copy the complete file into that ChatGPT Project's **Project Instructions**.
+3. Do not replace the project-specific section with another project's content.
+4. Verify the Project Instructions fit the current ChatGPT product limits. If they do not, retain the full universal instructions in the Project's reference sources and put a concise, explicit instruction in Project Instructions to consult that source before each task.
+5. Add project documents to Project Sources only when they must remain directly available or repository retrieval is unavailable. Do not add another project's sources.
+6. At the beginning of work, verify repository access and identify the exact sources actually inspected.
 
 ## Setup for a new ChatGPT CRM Project
 
-1. Open the project's **Project Instructions**.
-2. Copy the complete content of [instructions/UNIVERSAL_PROJECT_INSTRUCTIONS.md](instructions/UNIVERSAL_PROJECT_INSTRUCTIONS.md).
-3. Paste it into Project Instructions.
-4. If the project has a GitHub repository, copy [templates/PROJECT_REPOSITORY_CONFIGURATION.md](templates/PROJECT_REPOSITORY_CONFIGURATION.md), fill in the exact repository URL and branch if known, and add it to the Project Instructions or project reference files.
-5. Add relevant project documents to the Project's sources when repository access is unavailable or when specific documents must remain readily accessible.
-6. At the beginning of work, ask the assistant to verify repository access and identify the sources it actually inspected.
+1. Copy the complete content of [instructions/UNIVERSAL_PROJECT_INSTRUCTIONS.md](instructions/UNIVERSAL_PROJECT_INSTRUCTIONS.md).
+2. Add the project's verified repository configuration using [templates/PROJECT_REPOSITORY_CONFIGURATION.md](templates/PROJECT_REPOSITORY_CONFIGURATION.md).
+3. Add only project-specific source-of-truth paths, evidence rules, and constraints.
+4. Keep the universal section identical across projects. Never transfer project-specific facts between projects.
+5. Verify the Project Instructions fit the current ChatGPT product limits. If they do not, keep the full universal instructions in Project Sources and use a concise pointer in Project Instructions.
+6. Add only the project documents required for direct reference.
+7. Verify repository access and identify the sources actually inspected before starting work.
 
 ## Repository roles
 
 | Source | Responsibility |
 |---|---|
-| This repository | Shared engineering standards, orchestration, evidence rules, templates |
+| This repository | Shared engineering instructions, standards, orchestration, evidence rules, templates |
 | Dynamics CRM Engineering Team repository | Plugin implementation, role definitions, skill definitions, skill router |
 | Project repository | Project-specific business facts, schema, code, architecture, integrations, decisions |
 | ChatGPT Project sources | Additional project reference files made available in the current project |
@@ -34,6 +49,18 @@ For each task, the assistant should:
 - Ask only for information that is essential and cannot be verified.
 - Avoid unauthorized writes to repositories or external systems.
 - Report what was actually inspected, changed, and tested.
+
+## Shared instruction maintenance
+
+The universal instructions are maintained in `instructions/UNIVERSAL_PROJECT_INSTRUCTIONS.md`.
+
+There is no automatic synchronization from this file into project repositories or ChatGPT Projects. When the universal instructions change:
+1. Update each project's `PROJECT_INSTRUCTIONS.md` common section from the central source.
+2. Preserve the project-specific section unchanged unless its owner approves a change.
+3. Verify the common section is identical across all updated projects.
+4. Copy the complete updated project file into the corresponding ChatGPT Project Instructions manually.
+
+Do not claim synchronization until each target has been updated and verified.
 
 ## Repository access verification
 
