@@ -24,6 +24,8 @@ It is intentionally separate from:
 6. [Repository Discovery and Evidence](orchestration/REPOSITORY_DISCOVERY_AND_EVIDENCE.md) — how to inspect central and project repositories without guessing.
 7. [Project Repository Configuration](templates/PROJECT_REPOSITORY_CONFIGURATION.md) — project-specific repository configuration template.
 8. [Project Knowledge Index](templates/PROJECT_KNOWLEDGE_INDEX.md) — suggested index for project documentation.
+9. [Global ITS Document Template](templates/Global_ITS_Document_Template.docx) — mandatory reusable Word master for all Global ITS documents across projects.
+10. [Global ITS Document Template Standard](templates/GLOBAL_ITS_DOCUMENT_TEMPLATE_STANDARD.md) — required visual and content rules for using the master.
 
 ## Source hierarchy
 
