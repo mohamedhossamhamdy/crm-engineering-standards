@@ -39,6 +39,10 @@ For an existing project:
 | Project repository | Project-specific business facts, schema, code, architecture, integrations, decisions |
 | ChatGPT Project sources | Additional project reference files made available in the current project |
 
+## Global ITS document template
+
+Use `templates/Global_ITS_Document_Template.docx` as the mandatory starting point for every Global ITS document across projects. Follow `templates/GLOBAL_ITS_DOCUMENT_TEMPLATE_STANDARD.md`. Create a working copy, preserve the approved cover and full-width navy project/scope panel, use the approved interior header/footer and formatting styles, and place the refreshed Table of Contents immediately after the cover. Do not recreate the design from memory. Client-mandated templates or explicit user-approved exceptions apply only to the specific deliverable.
+
 ## Expected task behavior
 
 For each task, the assistant should:
