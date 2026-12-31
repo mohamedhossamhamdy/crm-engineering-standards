@@ -41,7 +41,7 @@ For an existing project:
 
 ## Global ITS document template
 
-Use `templates/Global_ITS_Document_Template.docx` as the mandatory starting point for every Global ITS document across projects. Follow `templates/GLOBAL_ITS_DOCUMENT_TEMPLATE_STANDARD.md`. Create a working copy, preserve the approved cover and full-width navy project/scope panel, use the approved interior header/footer and formatting styles, and place the refreshed Table of Contents immediately after the cover. Do not recreate the design from memory. Client-mandated templates or explicit user-approved exceptions apply only to the specific deliverable.
+Use `templates/Global_ITS_Document_Template_v2.docx` as the mandatory starting point for every Global ITS document across projects. The approved PDF companion/reference is `templates/Global_ITS_Document_Template_v2.pdf`. Follow `templates/GLOBAL_ITS_DOCUMENT_TEMPLATE_STANDARD.md`. Create a working copy of the Word master, preserve the approved cover and full-width navy project/scope panel, use the approved interior header/footer and formatting styles, and place the refreshed Table of Contents immediately after the cover. Do not recreate the design from memory. The PDF is a companion reference; use the Word file as the editable starting template. The earlier `Global_ITS_Document_Template.docx` file is retained and is not the current master. Client-mandated templates or explicit user-approved exceptions apply only to the specific deliverable.
 
 ## Expected task behavior
 
