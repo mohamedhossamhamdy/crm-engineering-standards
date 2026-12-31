@@ -3,10 +3,14 @@
 ## Status
 Mandatory shared document-production standard for Global ITS work across projects and business domains.
 
-## Master template
-- Master Word template: `templates/Global_ITS_Document_Template.docx`
-- Use the master as the starting point for every new Global ITS document.
-- Always create a working copy. Never write project content into or overwrite the master.
+## Approved master templates
+- Master editable Word template: `templates/Global_ITS_Document_Template_v2.docx`
+- Companion PDF reference: `templates/Global_ITS_Document_Template_v2.pdf`
+- Use the Word master as the starting point for every new Global ITS document.
+- Use the PDF as a visual/reference copy; it is not the editable starting template.
+- Always create a working copy. Never write project content into or overwrite either master file.
+- The earlier `templates/Global_ITS_Document_Template.docx` file is retained for historical continuity and is not the current master.
+- Keep the filenames above unchanged; these exact paths are authoritative.
 
 ## Required visual elements
 1. Cover page with the Global ITS handshake image and embedded Global ITS logo.
@@ -32,4 +36,4 @@ Mandatory shared document-production standard for Global ITS work across project
 A client-mandated template or an explicit user-approved exception may be used for a specific deliverable. This does not replace or modify the Global ITS master template.
 
 ## Availability
-If the master template cannot be retrieved, report the limitation and obtain approval before using an alternative. Do not claim compliance without using the actual master file.
+If the approved Word master cannot be retrieved, report the limitation and obtain approval before using an alternative. Do not claim compliance without using the actual master file.
